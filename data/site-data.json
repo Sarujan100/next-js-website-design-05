@@ -1,0 +1,309 @@
+{
+  "header": {
+    "_id": "6a1547636ecd390d87e71bd8",
+    "logo": {
+      "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779779384/uploads/e1zyjbccfy4ufggfcuvk.png",
+      "alt": "Painting sharu",
+      "href": "/",
+      "width": 127,
+      "height": 63
+    },
+    "languageSelector": {
+      "flag": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779701866/uploads/a6nha6hqzpdzit53vsr8.png",
+        "alt": "English",
+        "width": 0,
+        "height": 24
+      },
+      "arrow": {
+        "src": "/arrow_drop_down.png",
+        "width": 0,
+        "height": 24
+      },
+      "languages": [
+        {
+          "code": "EN",
+          "label": "English"
+        },
+        {
+          "code": "FR",
+          "label": "Français"
+        }
+      ]
+    },
+    "createdAt": "2026-05-26T07:10:27.994Z",
+    "updatedAt": "2026-05-26T07:10:27.994Z",
+    "__v": 0
+  },
+  "hero": {
+    "_id": "6a1552335a5f02106726d26d",
+    "eyebrow": "risus praesent vulputate. ",
+    "headline": "Vulputate et vulputate suspendisse natoque!",
+    "features": [
+      "Cursus Integer",
+      "Tellus Euismod Pellentesque",
+      "Tellus Euismod Pellentesque"
+    ],
+    "cta": {
+      "label": "Lorem Ipsum",
+      "href": "#"
+    },
+    "watermark": {
+      "mobile": {
+        "src": "/Vector-2.png",
+        "width": 360,
+        "height": 520
+      },
+      "tablet": {
+        "src": "/Vector.png",
+        "width": 600,
+        "height": 700
+      },
+      "desktop": {
+        "src": "/Vector.png",
+        "width": 902,
+        "height": 1224
+      }
+    },
+    "createdAt": "2026-05-26T07:56:35.856Z",
+    "updatedAt": "2026-05-26T10:47:46.598Z",
+    "__v": 0
+  },
+  "featureCard": {
+    "_id": "6a147eee0af626fbba6bdc44",
+    "background": {
+      "src": "/Vector3.png",
+      "alt": "Background Vector",
+      "width": 882,
+      "height": 1111
+    },
+    "images": {
+      "mobile": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779779860/uploads/lgxbdy9pwgjwqfltcfcj.png",
+        "alt": "Feature Illustration Mobile",
+        "width": 350,
+        "height": 350
+      },
+      "desktop": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779779862/uploads/utys37aibz3cia9fzqub.png",
+        "alt": "Feature Illustration Desktop",
+        "width": 714,
+        "height": 714
+      }
+    },
+    "content": {
+      "headline": "Vulputate et vulputate suspendisse natoque!",
+      "subLink": {
+        "text": "Vulputate et vulputate suspendisse natoque!",
+        "href": "#"
+      },
+      "paragraph": "Euismod magna id purus eget nunc ligula suspendisse dui netus. Condimentum blandit rutrum at mauris enim pulvinar duis etiam duis vulputate et vulputate suspendisse natoque id tellus consectetur pulvinar et.",
+      "cta": {
+        "label": "Lorem Ipsum"
+      }
+    },
+    "createdAt": "2026-05-25T16:55:10.239Z",
+    "updatedAt": "2026-05-26T07:50:33.861Z",
+    "__v": 0
+  },
+  "gridCard": {
+    "_id": "6a147f090af626fbba6bdc61",
+    "heading": "Cursus Integer Conseq Aliquam Tristique.",
+    "paragraph": "Quisque porttitor vitae vel amet neque scelerisque mattis. Consectetur nibh velit magna consectetur leo.",
+    "cta": {
+      "label": "Lorem Ipsum"
+    },
+    "cards": [
+      {
+        "number": 1,
+        "title": "Phasellus Vitae",
+        "subtitle": "Quisque",
+        "description": "Porttitor Vitae Vel Amet",
+        "bg": "white",
+        "icon": {
+          "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779694779/uploads/zvyd0quol84lz1ikkvvl.png",
+          "alt": "Icon 1",
+          "width": 60,
+          "height": 60
+        }
+      },
+      {
+        "number": 2,
+        "title": "Iaculis Magna",
+        "subtitle": "Porttitor",
+        "description": "Neque Scelerisque.",
+        "bg": "yellow",
+        "icon": {
+          "src": "/Icon-Images-2.png",
+          "alt": "Icon 2",
+          "width": 50,
+          "height": 50
+        }
+      },
+      {
+        "number": 3,
+        "title": "Velit Odio Phir",
+        "subtitle": "Ametneq",
+        "description": "Magna Consectetur Leo.",
+        "bg": "white",
+        "icon": {
+          "src": "/Icon-Images-3.png",
+          "alt": "Icon 3",
+          "width": 50,
+          "height": 50
+        }
+      },
+      {
+        "number": 4,
+        "title": "Eleifend Pulvinar",
+        "subtitle": "Vitae",
+        "description": "Consectetur Nibh Velit",
+        "bg": "yellow",
+        "icon": {
+          "src": "/Icon-Images-4.png",
+          "alt": "Icon 4",
+          "width": 50,
+          "height": 50
+        }
+      }
+    ],
+    "createdAt": "2026-05-25T16:55:37.682Z",
+    "updatedAt": "2026-05-25T16:55:37.682Z",
+    "__v": 0
+  },
+  "testimonialSection": {
+    "_id": "6a147ea80af626fbba6bdc13",
+    "heading": "What our customers thought?",
+    "paragraph": "Euismod magna id purus eget nunc ligula suspendisse dui netus. Condimentum blandit rutrum at mauris enim pulvinar duis etiam duis.",
+    "author": "Holly Davidson",
+    "profileImage": {
+      "desktop": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779694864/uploads/vwxab1lmrcgod4labzz8.png",
+        "alt": "Holly Davidson",
+        "width": 472,
+        "height": 472
+      },
+      "mobile": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779694864/uploads/vwxab1lmrcgod4labzz8.png",
+        "alt": "Holly Davidson",
+        "width": 272,
+        "height": 272
+      }
+    },
+    "arrows": {
+      "prev": {
+        "src": "/trending_flat.png",
+        "alt": "Previous"
+      },
+      "next": {
+        "src": "/trending_flat-2.png",
+        "alt": "Next"
+      }
+    },
+    "background": {
+      "src": "/Vector.png",
+      "width": 902,
+      "height": 1224
+    },
+    "createdAt": "2026-05-25T16:54:00.982Z",
+    "updatedAt": "2026-05-25T16:54:21.934Z",
+    "__v": 0
+  },
+  "ctaSection": {
+    "_id": "6a147e1c0af626fbba6bdbce",
+    "heading": "Cursus Integer consequat Tristique.",
+    "cta": {
+      "label": "Lorem Ipsum"
+    },
+    "features": [
+      "Cursus Integer",
+      "Tellus Euismod Pellentesque",
+      "Tellus Euismod Pellentesque",
+      "Pellentesque Tempus",
+      "Aliquot Tristique"
+    ],
+    "checkIcon": {
+      "src": "/icon.png",
+      "width": 25,
+      "height": 25
+    },
+    "images": {
+      "desktop": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779694983/uploads/fkvdh80ws0hbvy5q9wpc.png",
+        "alt": "Illustration",
+        "width": 714,
+        "height": 714
+      },
+      "mobile": {
+        "src": "https://res.cloudinary.com/dxcbyrkv6/image/upload/v1779694983/uploads/fkvdh80ws0hbvy5q9wpc.png",
+        "alt": "Illustration",
+        "width": 350,
+        "height": 350
+      }
+    },
+    "background": {
+      "src": "/Vector001.png",
+      "width": 1060,
+      "height": 1111
+    },
+    "createdAt": "2026-05-25T16:51:40.286Z",
+    "updatedAt": "2026-05-25T16:53:29.720Z",
+    "__v": 0
+  },
+  "faqSection": {
+    "_id": "6a147daf0af626fbba6bdb93",
+    "heading": "Phasellus a vitae iaculis magna.",
+    "subtitle": "Phasellus a vitae iaculis magna eleifend pulvinar velit odio.",
+    "background": {
+      "src": "/Vector002.png",
+      "width": 375,
+      "height": 1033
+    },
+    "items": [
+      {
+        "q": "Quam vehicula faucibus amet lorem.",
+        "a": "Euismod magna id purus eget nunc ligula suspendisse dui netus. Condimentum blandit rutrum at mauris enim pulvinar duis etiam duis. Mauris fermentum praesent tellus euismod."
+      },
+      {
+        "q": "Pellentesque tempus sed phasellus vel.",
+        "a": "Euismod magna id purus eget nunc ligula suspendisse dui netus. Condimentum blandit rutrum at mauris enim pulvinar duis etiam duis."
+      },
+      {
+        "q": "Mauris fermentum praesent tellus euismod pellentesque urna ac massa in.",
+        "a": "Euismod magna id purus eget nunc ligula suspendisse dui netus. Condimentum blandit rutrum at mauris enim pulvinar duis etiam duis."
+      },
+      {
+        "q": "Vulputate et vulputate suspendisse natoque id tellus consectetur pulvinar et.",
+        "a": "Euismod magna id purus eget nunc ligula suspendisse dui netus. Condimentum blandit rutrum at mauris enim pulvinar duis etiam duis."
+      },
+      {
+        "q": "Hello",
+        "a": "Sharujan"
+      }
+    ],
+    "createdAt": "2026-05-25T16:49:51.163Z",
+    "updatedAt": "2026-05-26T10:50:14.781Z",
+    "__v": 0
+  },
+  "footer": {
+    "_id": "6a147d7d0af626fbba6bdb76",
+    "heading": {
+      "line1": "Vulputate et pulvinar ethre",
+      "line2": "suspendisse tellus consecteur"
+    },
+    "cta": {
+      "label": "Lorem Ipsum",
+      "href": "#"
+    },
+    "copyright": "Copyright © 2022 Lorem Ipsum.",
+    "links": [
+      {
+        "label": "Privacy Policy | Terms & Conditions",
+        "href": "#"
+      }
+    ],
+    "createdAt": "2026-05-25T16:49:01.409Z",
+    "updatedAt": "2026-05-25T16:49:01.409Z",
+    "__v": 0
+  }
+}
